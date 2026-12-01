@@ -1,0 +1,20 @@
+ <!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <style>
+    body {
+      background-color: #FFF8E7;
+      color: #2c241b;
+    }
+  </style>
+</head>
+<body>
+  <h1 align="center">ĐỌC SÁCH HAY</h1>
+  <a href="file:///D:/sublime%20text%20phan%20mymy/b%C3%A0i%20t%E1%BA%ADp.html">
+    <img src="https://revelogue.com/wp-content/uploads/2020/04/bia-truyen-ngan-Chi-Pheo.jpg" width="150" height="200">  
+  </a>
+</body>
+</html>
